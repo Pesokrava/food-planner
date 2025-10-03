@@ -1,0 +1,24 @@
+html, body {
+  width: 100vw;
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+  overflow: hidden; /* Prevent scrollbars if not needed */
+}
+
+#root {
+  width: 100%;
+  height: 100%;
+  display: flex; /* Ensure #root fills the space and its children can too */
+  flex-direction: column;
+}
+
+/* Optional: Global box-sizing for consistent layout */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Remove or adjust other styles from the original App.css if they interfere */
+/* For example, the .logo, .card, .read-the-docs styles are not relevant to the new LandingPage */
